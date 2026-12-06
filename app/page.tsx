@@ -30,28 +30,47 @@ export default function Home() {
       {/* ═══════════════════════════════════════════
           NAVIGATION BAR
       ═══════════════════════════════════════════ */}
-      <nav className="w-full bg-[#FFFAEF] border-b-2 border-[#161310] px-4 sm:px-6 py-2.5 sm:py-3 flex items-center justify-between">
-        <div className="flex items-center gap-2">
-          <span className="font-pixel text-base sm:text-xl text-[#161310] tracking-tight flex items-center gap-1.5 sm:gap-2">
+      <nav className="w-full bg-[#FFFAEF] border-b-2 border-[#161310] px-3 sm:px-6 py-2.5 sm:py-3 flex items-center justify-between gap-2">
+        <div className="flex items-center shrink-0">
+          <span className="font-pixel text-sm sm:text-xl text-[#161310] tracking-tight flex items-center gap-1 sm:gap-2">
             <span>NET</span>
             <Image
               src="/images/nav-logo.png"
               alt="Logo"
               width={20}
               height={20}
-              className="w-4 h-4 sm:w-5 sm:h-5 object-contain inline-block -mt-0.5"
+              className="w-3.5 h-3.5 sm:w-5 sm:h-5 object-contain inline-block -mt-0.5"
               priority
             />
             <span>PLAYBOOK</span>
           </span>
         </div>
-        <div className="flex items-center">
+        <div className="flex items-center gap-1.5 sm:gap-3 shrink-0">
+          <a
+            href="https://discord.com/users/1284063515702988823"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Contact me on Discord"
+            title="Contact me on Discord"
+            className="btn-brutal btn-brutal-secondary bg-white !py-1.5 !px-2 !text-[11px] sm:!py-2 sm:!px-3.5 sm:!text-sm !shadow-[2px_2px_0px_#161310] sm:!shadow-[3px_3px_0px_#161310]"
+          >
+            <svg
+              className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0 text-[#5865F2]"
+              viewBox="0 0 24 24"
+              fill="currentColor"
+              aria-hidden="true"
+            >
+              <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z" />
+            </svg>
+            <span className="sm:hidden">Discord</span>
+            <span className="hidden sm:inline">Contact on Discord</span>
+          </a>
           <Button
             href={TALLY_URL}
             target="_blank"
             rel="noopener noreferrer"
             variant="cobalt"
-            className="!py-1.5 !px-2.5 !text-xs sm:!py-2 sm:!px-4 sm:!text-sm !shadow-[2px_2px_0px_#161310] sm:!shadow-[3px_3px_0px_#161310]"
+            className="!py-1.5 !px-2.5 !text-[11px] sm:!py-2 sm:!px-4 sm:!text-sm !shadow-[2px_2px_0px_#161310] sm:!shadow-[3px_3px_0px_#161310]"
             arrowClassName="w-3 h-3 sm:w-3.5 sm:h-3.5"
           >
             Get Playbook
@@ -195,7 +214,7 @@ export default function Home() {
                 <div className="flex items-center justify-between">
                   <span className="stamp text-[#6b6459] text-[10px]">ATTEMPT 02</span>
                   <span className="text-xs font-medium text-[#161310]">
-                    +34 Points
+                    +34 Score
                   </span>
                 </div>
                 <div className="font-pixel-num text-3xl sm:text-4xl text-[#161310]">
@@ -213,12 +232,12 @@ export default function Home() {
             <ScrollReveal delayMs={150}>
               <div className="card-hard p-5 space-y-3 relative h-full">
                 <div className="absolute -top-3 -right-2 bg-[#C4432B] text-[#FFFAEF] text-[10px] font-bold uppercase px-3 py-1 border-2 border-[#161310] shadow-[2px_2px_0px_#161310] rotate-2">
-                  ★ BEST SCORE
+                  ★ HIGHEST SCORE
                 </div>
                 <div className="flex items-center justify-between">
                   <span className="stamp text-[#2E5DD6] text-[10px]">ATTEMPT 03</span>
                   <span className="text-xs font-medium text-[#C4432B]">
-                    +9 Points
+                    +9 Score
                   </span>
                 </div>
                 <div className="font-pixel-num text-3xl sm:text-4xl text-[#161310]">
@@ -542,7 +561,7 @@ export default function Home() {
             </div>
 
             <p className="text-xs sm:text-sm text-[#FFFAEF]/60 font-normal mt-4">
-              Pay with Easypaisa, JazzCash, NayaPay, or SadaPay • PDF and sheets sent to your email
+              Pay with Easypaisa, JazzCash, or SadaPay • PDF and sheets sent to your email
             </p>
           </ScrollReveal>
         </div>
@@ -567,6 +586,17 @@ export default function Home() {
         </div>
         <p className="text-xs sm:text-sm text-[#FFFAEF]/60 font-normal">
           An independent guide by a NET student. Not an official NUST publication.
+        </p>
+        <p className="text-xs text-[#FFFAEF]/70 font-normal">
+          Got a question?{" "}
+          <a
+            href="https://discord.com/users/1284063515702988823"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline underline-offset-2 text-[#FFFAEF] hover:text-[#2E5DD6] transition-colors"
+          >
+            Message me on Discord
+          </a>
         </p>
         <p className="text-[11px] text-[#FFFAEF]/40 font-normal">
           © 2027 The NUST NET Playbook. All rights reserved.

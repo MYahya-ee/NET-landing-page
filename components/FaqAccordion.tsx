@@ -12,7 +12,7 @@ const faqs: FaqItem[] = [
   {
     question: "How do I pay?",
     answer:
-      'Tap "Get the Playbook" to open the form. Send 650 PKR through Easypaisa, JazzCash, NayaPay, or SadaPay. Then upload your payment screenshot.',
+      'Tap "Get the Playbook" to open the form. Send 650 PKR through Easypaisa, JazzCash, or SadaPay. Then upload your payment screenshot.',
   },
   {
     question: "What do I get, and how fast does it arrive?",
@@ -27,7 +27,12 @@ const faqs: FaqItem[] = [
   {
     question: "Is this for Pre-Medical students?",
     answer:
-      "It focuses on NET-Engineering (Mathematics, Physics, English), which applies to Engineering and Computing programmes.",
+      "Absolutely, yes! This playbook is built to help you no matter what academic background you're coming from. The study system, subject routines, and timed practice strategies are designed so anyone can follow along and improve.",
+  },
+  {
+    question: "Is this for O/A Level students too?",
+    answer:
+      "Absolutely! In fact, it's even more helpful for O/A Level students because it gives you clear, practical strategies to prepare and master the FSc curriculum even if it's completely new to you.",
   },
 ];
 
