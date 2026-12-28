@@ -38,8 +38,11 @@ export default function MobileStickyBar({ tallyUrl }: MobileStickyBarProps) {
         <span className="font-pixel text-[10px] text-[#6b6459] uppercase">
           NET-2027
         </span>
-        <span className="text-base font-medium text-[#161310] leading-none">
-          650 PKR
+        <span className="text-base font-medium text-[#161310] leading-none flex items-center gap-1.5">
+          <span className="text-xs text-[#6b6459] line-through font-normal">
+            750
+          </span>
+          <span>600 PKR</span>
         </span>
       </div>
       <Button

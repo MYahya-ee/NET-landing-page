@@ -104,7 +104,13 @@ export default function Home() {
               rel="noopener noreferrer"
               className="btn-brutal btn-brutal-cobalt w-full sm:w-auto text-base"
             >
-              <span>Get the Playbook — 650 PKR</span>
+              <span>
+                Get the Playbook —{" "}
+                <span className="line-through opacity-75 font-normal mr-1">
+                  750
+                </span>
+                600 PKR
+              </span>
               <svg
                 className="w-4 h-4 shrink-0 btn-arrow"
                 fill="none"
@@ -555,7 +561,13 @@ export default function Home() {
                 rel="noopener noreferrer"
                 className="btn-brutal w-full sm:w-auto text-base py-3.5 px-7 border-2 border-[#FFFAEF]/20 bg-[#2E5DD6] text-white font-medium shadow-[4px_4px_0px_rgba(255,250,239,0.15)] hover:translate-x-[1px] hover:translate-y-[1px] hover:shadow-[3px_3px_0px_rgba(255,250,239,0.15)] transition-all"
               >
-                <span>Get the Playbook — 650 PKR</span>
+                <span>
+                Get the Playbook —{" "}
+                <span className="line-through opacity-75 font-normal mr-1">
+                  750
+                </span>
+                600 PKR
+              </span>
                 <svg className="w-4 h-4 shrink-0 btn-arrow" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 12h14m-7-7l7 7-7 7" /></svg>
               </a>
             </div>

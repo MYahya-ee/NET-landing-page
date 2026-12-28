@@ -12,7 +12,7 @@ const faqs: FaqItem[] = [
   {
     question: "How do I pay?",
     answer:
-      'Tap "Get the Playbook" to open the form. Send 650 PKR through Easypaisa, JazzCash, or SadaPay. Then upload your payment screenshot.',
+      'Tap "Get the Playbook" to open the form. Send 600 PKR through Easypaisa, JazzCash, or SadaPay. Then upload your payment screenshot.',
   },
   {
     question: "What do I get, and how fast does it arrive?",
